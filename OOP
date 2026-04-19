@@ -1,0 +1,35 @@
+#include <iosteam>
+#include <string>
+using namespace std;
+
+  class Teacher {
+public:
+  string name;
+  string dept;
+  string subject;
+  double salary;
+
+      void changeDept(string newDept) {
+          dept = newDept;
+      }
+};
+
+class account {
+  Account() {
+
+}
+
+public:
+  sting accountID;
+  string username;
+private;
+  string password;
+  double balance;
+int main() {
+      Buissness b1;
+    b1.name = "Dinu Malik"
+    b1.company = "Panther"
+    bn.dept = "Private"
+    b1.networth = "10000 $"
+          return 0;
+}
